@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Royal Antiquities Museum</title>
+    <link rel="stylesheet" href="css/output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+</head>
+<body>
+
+    <!-- =====================
+            Header Section
+    ========================== -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="header__logo">
+                <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Orange Triangle / Pyramid -->
+                    <path d="M30 5L55 50H5L30 5Z" fill="#e87722"/>
+                    <!-- Stylized Cut -->
+                    <path d="M30 15L45 45H15L30 15Z" fill="#ffffff"/>
+                    <!-- Text hint -->
+                    <rect x="5" y="52" width="50" height="3" fill="#e87722"/>
+                    </svg>
+                <div class="header__logo-text">
+                    <span>The Royal</span>
+                    <span>Antiquities</span>
+                    <span>Museum</span>
+                </div>
+            </a>
+
+            <nav class="header__nav">
+                <ul class="header__menu">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#story">About</a></li>
+                    <li><a href="#treasures">Exhibitions</a></li>
+                    <li><a href="#tickets">Tickets</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#visit">Visit</a></li>
+                    <li><a href="#news">Events</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li class="mobile-only"><a href="#" class="highlight-text">Sign Up</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <a href="#" class="btn btn--primary desktop-only">Sign Up</a>
+                <div class="header__toggle" id="mobile-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================
+             Hero Section
+    ========================== -->
+    <section class="hero" id="hero">
+        <div class="hero__bg">
+            <!-- Placeholder for large museum interior image -->
+            <img src="https://images.unsplash.com/photo-1554907984-15263bfd63bd?q=80&w=2070&auto=format&fit=crop" alt="Museum Hall">
+        </div>
+        <div class="container hero__content">
+            <h1 class="hero__title">Odyssey Through <br> 5,000 Years Of <br> Civilization</h1>
+            <p class="hero__subtitle">Immerse yourself in the world’s most comprehensive collection of ancient marvels and witness the dawn of civilization.</p>
+            <div class="hero__cta-wrapper">
+                <a href="#visit" class="btn btn--primary">Plan Your Visit</a>
+                <i class="fa-solid fa-arrow-right hero__arrow"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================
+           Story Section
+    ========================== -->
+    <section class="story section-padding" id="story">
+        <div class="container story__container">
+            <div class="story__text">
+                <h2 class="section-title">The Legacy of the <br> Royal Museum</h2>
+                <p class="section-text">The Royal Antiquities Museum stands as a bridge between the glorious epoch of the Pharaohs and the modern world. Designed to house the complete collection of the King's treasures, it stands as a testament to architectural brilliance.</p>
+                <a href="#" class="link-arrow">Read Our Story</a>
+            </div>
+            <div class="story__image">
+                <img src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?q=80&w=1929&auto=format&fit=crop" alt="Museum Architecture">
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================
+        Treasures Section
+    ========================== -->
+    <section class="treasures section-padding" id="treasures">
+        <div class="container">
+            <div class="treasures__header">
+                <h2 class="section-title text-center">Unveil Timeless Relics</h2>
+            </div>
+            <div class="treasures__grid">
+                <!-- Card 1 -->
+                <article class="card">
+                    <div class="card__img">
+                        <img src="https://images.unsplash.com/photo-1738580786382-6cd4b9f4a7aa?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Abu Simbel Statues">
+                    </div>
+                    <div class="card__content">
+                        <h3 class="card__title">Ramses: The Great Ancestor</h3>
+                        <p class="card__desc">The colossus of Ramses II (c. 1279–1213 BCE) stands as the guardian of the main hall, embodying the power of the 19th Dynasty.</p>
+                        <a href="#" class="link-arrow">Learn More</a>
+                    </div>
+                </article>
+                <!-- Card 2 -->
+                <article class="card">
+                    <div class="card__img">
+                        <img src="https://images.unsplash.com/photo-1544411047-c491e34a24e0" alt="Golden Mask"/>
+                    </div>
+                    <div class="card__content">
+                        <h3 class="card__title">The Golden Mask of Kings</h3>
+                        <p class="card__desc">The world-famous death mask (c. 1323 BCE), discovered intact, reveals the unparalleled craftsmanship of ancient goldsmiths.</p>
+                        <a href="#" class="link-arrow">Learn More</a>
+                    </div>
+                </article>
+                <!-- Card 3 -->
+                <article class="card">
+                    <div class="card__img">
+                        <img src="https://images.unsplash.com/photo-1606112219348-204d7d8b94ee" alt="Pharaoh Statue">
+                    </div>
+                    <div class="card__content">
+                        <h3 class="card__title">The Guardian Triad</h3>
+                        <p class="card__desc">Pharaoh Menkaure flanked by goddesses (c. 2548 BCE), representing the divine protection of the 4th Dynasty rulers.</p>
+                        <a href="#" class="link-arrow">Learn More</a>
+                    </div>
+                </article>
+            </div>
+            <div class="treasures__footer">
+                <a href="#" class="btn btn--outline">Explore All Exhibitions</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================
+         Tickets Section
+    ========================== -->
+    <section class="tickets section-padding bg-light" id="tickets">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="section-title">Admission & Tickets</h2>
+                <p class="section-text" style="max-width: 600px; margin: 0 auto;">Choose the perfect way to experience the Royal Antiquities Museum. All tickets include access to the main hall and the gardens.</p>
+            </div>
+
+            <div class="tickets__grid">
+                <!-- Standard Ticket -->
+                <div class="ticket-card">
+                    <div class="ticket-card__header">
+                        <h3 class="ticket-card__title">Standard</h3>
+                        <div class="ticket-card__price">
+                            <span class="currency">$</span>25
+                            <span class="period">/ person</span>
+                        </div>
+                    </div>
+                    <ul class="ticket-card__features">
+                        <li><i class="fa-solid fa-check"></i> Main Hall Access</li>
+                        <li><i class="fa-solid fa-check"></i> Garden Walk</li>
+                        <li><i class="fa-solid fa-check"></i> Digital Guide</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Special Exhibitions</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Fast Track Entry</li>
+                    </ul>
+                    <a href="#" class="btn btn--outline">Buy Ticket</a>
+                </div>
+
+                <!-- VIP Ticket (Featured) -->
+                <div class="ticket-card ticket-card--featured">
+                    <div class="ticket-card__label">Most Popular</div>
+                    <div class="ticket-card__header">
+                        <h3 class="ticket-card__title">Royal Pass</h3>
+                        <div class="ticket-card__price">
+                            <span class="currency">$</span>55
+                            <span class="period">/ person</span>
+                        </div>
+                    </div>
+                    <ul class="ticket-card__features">
+                        <li><i class="fa-solid fa-check"></i> <strong>Fast Track Entry</strong></li>
+                        <li><i class="fa-solid fa-check"></i> All Exhibitions Access</li>
+                        <li><i class="fa-solid fa-check"></i> Guided Tour (45 min)</li>
+                        <li><i class="fa-solid fa-check"></i> 360° Virtual Experience</li>
+                        <li><i class="fa-solid fa-check"></i> 10% Gift Shop Discount</li>
+                    </ul>
+                    <a href="#" class="btn btn--primary">Buy Ticket</a>
+                </div>
+
+                <!-- Student/Group Ticket -->
+                <div class="ticket-card">
+                    <div class="ticket-card__header">
+                        <h3 class="ticket-card__title">Student</h3>
+                        <div class="ticket-card__price">
+                            <span class="currency">$</span>15
+                            <span class="period">/ person</span>
+                        </div>
+                    </div>
+                    <ul class="ticket-card__features">
+                        <li><i class="fa-solid fa-check"></i> Valid Student ID Required</li>
+                        <li><i class="fa-solid fa-check"></i> Main Hall Access</li>
+                        <li><i class="fa-solid fa-check"></i> Garden Walk</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Special Exhibitions</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Fast Track Entry</li>
+                    </ul>
+                    <a href="#" class="btn btn--outline">Buy Ticket</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================
+          360 View Section
+    ========================== -->
+    <section class="view360">
+        <div class="container">
+            <h2 class="section-title text-center mb-4">Museum View 360°</h2>
+        </div>
+        <div class="view360__viewport">
+            <img src="https://images.unsplash.com/photo-1593103499244-6c882f0163cf?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="360 View Placeholder">
+            <div class="view360__controls">
+                <button aria-label="Zoom In"><i class="fa-solid fa-plus"></i></button>
+                <button aria-label="Zoom Out"><i class="fa-solid fa-minus"></i></button>
+                <button aria-label="Fullscreen"><i class="fa-solid fa-expand"></i></button>
+            </div>
+            <div class="view360__compass">
+                <i class="fa-regular fa-compass"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================
+        Plan Visit Section
+    ========================== -->
+    <section class="visit section-padding" id="visit">
+        <div class="container visit__container">
+            <div class="visit__header text-center">
+                <h2 class="section-title">Plan Your Visit</h2>
+                <p class="visit__hours"><span class="highlight">Opening Hours:</span> Daily from 9 AM to 6 PM, with extended hours until 9 PM on Wednesdays and Saturdays.</p>
+                <h3 class="visit__subheading">Museum Location</h3>
+            </div>
+            
+            <div class="visit__map-wrapper">
+                <!-- Simulated Map Graphic -->
+                <div class="visit__map">
+                    <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=2074&auto=format&fit=crop" class="map-bg" alt="Map Background">
+                    <div class="map-marker" style="top: 40%; left: 50%;">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div class="marker-info">Main Entrance</div>
+                    </div>
+                    <div class="map-path">
+                        <!-- SVG path simulation could go here -->
+                        <svg viewBox="0 0 100 100" class="path-line">
+                            <path d="M10 90 Q 50 50 90 90" stroke="#e87722" fill="none" stroke-width="2" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="visit__action text-center">
+                <a href="#" class="btn btn--outline">Book Your Ticket</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================
+       Reviews Section
+    ========================== -->
+    <section class="reviews section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Visitor Voices</h2>
+            <div class="reviews__grid">
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>"An absolute marvel of architecture and history. The collection is breathtaking."</p>
+                    <cite>- Sarah Jenkins</cite>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>"Walking through the halls felt like time travel. A must-see destination."</p>
+                    <cite>- David Al-Masri</cite>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>"The 360 view and the grand atrium are unlike anything else in the world."</p>
+                    <cite>- Elena Rossi</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================
+         Gallery Section
+    ========================== -->
+    <section class="gallery section-padding" id="gallery">
+        <div class="container">
+            <h2 class="section-title text-center">Our Gallery</h2>
+            <div class="gallery__grid">
+                <!-- Large item -->
+                <div class="gallery__item gallery__item--large">
+                    <img src="https://images.unsplash.com/photo-1574864745093-5566c5be5855?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Pyramids view">
+                </div>
+                <!-- Small items -->
+                <div class="gallery__item">
+                    <img src="https://images.unsplash.com/photo-1749671232832-eba0843c027a?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Interior Hall">
+                </div>
+                <div class="gallery__item">
+                    <img src="https://plus.unsplash.com/premium_photo-1674597029908-9e9dc257d4e4?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Golden Relic">
+                </div>
+                <div class="gallery__item">
+                    <img src="https://images.unsplash.com/photo-1597489420377-e23d4a080346?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Silhouette">
+                </div>
+                <div class="gallery__item gallery__item--overlay">
+                    <img src="https://images.unsplash.com/photo-1544213456-bc37cb97df74?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="More">
+                    <a href="#" class="gallery__link">See More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================
+         News Section
+    ========================== -->
+    <section class="news section-padding" id="news">
+        <div class="container">
+            <h2 class="section-title text-center">Events & News</h2>
+            <div class="news__grid">
+                <article class="news-card">
+                    <img src="https://images.unsplash.com/photo-1710659077496-56e21148f7fb?q=80&w=618&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="News 1">
+                    <h3 class="news-card__title">New Wing Opens to Public</h3>
+                    <p class="news-card__body">The long-awaited expansion is finally accessible, offering a deeper look into the Middle Kingdom.</p>
+                    <a href="#" class="link-arrow">Read More</a>
+                </article>
+                <article class="news-card">
+                    <img src="https://plus.unsplash.com/premium_photo-1658506813192-074af2c51d66?q=80&w=847&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="News 2">
+                    <h3 class="news-card__title">International Media Praise</h3>
+                    <p class="news-card__body">Global news outlets have dubbed the museum 'The Jewel of the Nile' following the grand opening.</p>
+                    <a href="#" class="link-arrow">Read More</a>
+                </article>
+                <article class="news-card">
+                    <img src="https://images.unsplash.com/photo-1724418990209-c43e45063c86?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="News 3">
+                    <h3 class="news-card__title">The King's Tut Exhibition</h3>
+                    <p class="news-card__body">For the first time, the complete collection of the boy king is on display in one location.</p>
+                    <a href="#" class="link-arrow">Read More</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================
+       Contact / Newsletter
+    ========================== -->
+    <section class="contact section-padding bg-accent" id="contact">
+        <div class="container text-center">
+            <h2 class="section-title text-white">Stay Connected</h2>
+            <p class="contact__text">Subscribe to our newsletter for the latest updates and exhibition news.</p>
+            <form class="contact__form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn--white">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- =====================
+            Footer
+    ========================== -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__brand">
+                <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Orange Triangle / Pyramid -->
+                    <path d="M30 5L55 50H5L30 5Z" fill="#e87722"/>
+                    <!-- Stylized Cut -->
+                    <path d="M30 15L45 45H15L30 15Z" fill="#ffffff"/>
+                    <!-- Text hint -->
+                    <rect x="5" y="52" width="50" height="3" fill="#e87722"/>
+                    </svg>
+                <div class="footer__brand-name">
+                    <h3>The Royal <br> Antiquities <br> Museum</h3>
+                    <p>Where history lives forever.</p>
+                    <p>Experience Egypt's timeless heritage at the world's largest archaeological museum.</p>
+                </div>
+            </div>
+            
+            <div class="footer__links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#story">About</a></li>
+                    <li><a href="#treasures">Exhibitions</a></li>
+                    <li><a href="#visit">Visit</a></li>
+                    <li><a href="#">Tickets</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__info">
+                <h4>Visitor Information</h4>
+                <p>Address: Giza Plateau, Cairo, Egypt</p>
+                <p><strong>Opening Hours:</strong> 9:00 AM – 7:00 PM</p>
+                <p><strong>Email:</strong> info@royalmuseum.eg</p>
+                <p><strong>Phone:</strong> +20 2 1234 5678</p>
+            </div>
+        </div>
+        <div class="footer__bottom container">
+            <p>© 2025 The Royal Antiquities Museum. All Rights Reserved.</p>
+            <p><a href="#">Terms of Use</a> | <a href="#">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script src="script/script.js" defer></script>
+</body>
+</html>
